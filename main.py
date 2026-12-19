@@ -1,7 +1,7 @@
-"""Entry: one comedy line, make.fun competition entry."""
+"""Entry: one comedy line."""
 import os
 from pathlib import Path
-LINE = """Back in my day we had no caller ID. We just answered the phone and took our chances. Character was cheaper then."""
+LINE = """Back in my day we had no caller ID. We answered the phone blind and built character. Or trauma. Same thing."""
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out.mkdir(parents=True, exist_ok=True)
 (out / "entry.txt").write_text(LINE, encoding="utf-8")
